@@ -8,15 +8,21 @@
 
 [![Email](https://img.shields.io/badge/Email-huynhquocanh11112222%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8&labelColor=1e293b)](mailto:huynhquocanh11112222@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8&labelColor=1e293b)](https://www.linkedin.com/in/qu%E1%BB%91c-anh-undefined-2611113a8/)
+[![Paper](https://img.shields.io/badge/SSRC%202026-Published%20Paper-0f172a?style=for-the-badge&logo=googlescholar&logoColor=10b981&labelColor=1e293b)](https://ssrc.fit.iuh.edu.vn/conf/article/view/500)
 [![CI](https://img.shields.io/github/actions/workflow/status/QuocAnh-s/water-meter-ocr-edge/ci.yml?style=for-the-badge&label=Flagship%20CI&labelColor=1e293b)](https://github.com/QuocAnh-s/water-meter-ocr-edge/actions)
 
 </div>
 
 ---
 
-### Achievements & Research
+### Publication & Award
 
-- **Co-author — Student Scientific Research Paper (Successfully Defended, Faculty Level — FIT, IUH):** *MeterReadAI: A Deep Learning-based Water Meter Digit Recognition System* ([original team repo](https://github.com/GiaThinh110605/MeterReadAI)). Contributed `YOLOE-v8s-seg` training, Tesseract OCR baseline evaluation, dataset labeling, and billing rules specification.
+> 🏆 **Best Presentation Award (*Giải Trình Bày Xuất Sắc*)** — 2nd Student Scientific Research Conference (SSRC 2026), Faculty of Information Technology, Industrial University of Ho Chi Minh City (IUH)
+
+- **Paper:** [*MeterReadAI: Phân đoạn vùng số và nhận dạng chỉ số đồng hồ nước bằng YOLO và CRNN*](https://ssrc.fit.iuh.edu.vn/conf/article/view/500) — Published in *International Student Scientific Research Journal on ICT (SSRC)*, Vol. 2, No. 2 (2026), Computer Science & Data Science track.
+- **Co-authors:** Nguyen Le Nguyen Khanh, Lam Gia Thinh, Tran Quang Hung, **Huynh Quoc Anh**, Pham Dang Khoa, Vo Nguyen Bao Duy, Nguyen Ngo Cong Hung, Le Thi Vinh Thanh.
+- **Links:** [Published Article (SSRC)](https://ssrc.fit.iuh.edu.vn/conf/article/view/500) · [Team Live Demo (Hugging Face)](https://huggingface.co/spaces/Thinh11062005/MeterReadAI) · [Team Research Repo](https://github.com/GiaThinh110605/MeterReadAI) · [My Edge Deployment](https://github.com/QuocAnh-s/water-meter-ocr-edge)
+- **My Contribution in Team Research:** Trained & benchmarked `YOLOE-v8s-seg` across D1–D4 (ablation against closed-set YOLO nano), implemented Zacharias et al. image preprocessing & Tesseract 5 OCR baseline (`3.18%–3.54%` SA vs `89.96%–95.96%` CRNN), labeled D4 sequences, and specified water tariff/billing validation rules.
 
 ---
 
@@ -39,10 +45,11 @@
         <a href="https://github.com/QuocAnh-s/water-meter-ocr-edge">water-meter-ocr-edge</a>
       </h4>
       <p>
-        End-to-end water meter reading microservice built for pure CPU <b>ONNX Runtime</b>
-        (no PyTorch required at inference). Combines <b>YOLO11n-seg</b> instance segmentation,
-        <b>4-point perspective rectification</b>, pluggable <b>CRNN-CTC / Tesseract OCR</b>,
-        and human-in-the-loop billing safety guards behind a CLI, REST API &amp; 1-click Web UI.
+        Standalone edge-deployment microservice extending our <b>SSRC 2026 MeterReadAI</b> research
+        for pure CPU <b>ONNX Runtime</b> (zero PyTorch required). Combines <b>YOLO11n-seg</b>
+        instance segmentation, <b>4-point perspective rectification</b>, pluggable
+        <b>CRNN-CTC / Tesseract OCR</b>, and human-in-the-loop billing safety guards behind a CLI,
+        REST API &amp; 1-click Web UI.
       </p>
       <p>
         <code>11.1 MB ONNX</code> · <code>~64ms CPU</code> · <code>25 CI Tests</code> · <code>Docker</code>
