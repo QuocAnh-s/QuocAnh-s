@@ -7,7 +7,7 @@
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-huynhquocanh11112222%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8&labelColor=1e293b)](mailto:huynhquocanh11112222@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8&labelColor=1e293b)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8&labelColor=1e293b)](https://www.linkedin.com/in/qu%E1%BB%91c-anh-undefined-2611113a8/)
 [![Location](https://img.shields.io/badge/Ho%20Chi%20Minh%20City-Vietnam-0f172a?style=for-the-badge&logo=googlemaps&logoColor=10b981&labelColor=1e293b)]()
 
 </div>
