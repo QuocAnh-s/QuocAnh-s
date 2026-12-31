@@ -1,48 +1,81 @@
 <div align="center">
+  <img src="./assets/header.svg" alt="Huynh Quoc Anh — Computer Science Student @ IUH" width="100%" />
+</div>
 
-# Hi, I'm Huynh Quoc Anh 👋
+<br/>
 
-**Computer Science Student @ Industrial University of Ho Chi Minh City (IUH)**  
-Building practical **Computer Vision**, **AI Applications**, and **Backend Web** projects.
+<div align="center">
 
-[![Email](https://img.shields.io/badge/Email-huynhquocanh11112222%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:huynhquocanh11112222@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-QuocAnh--s-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/QuocAnh-s)
-[![Status](https://img.shields.io/badge/Open%20to-2027%20Internship-2EA44F?style=flat-square)]()
+[![Email](https://img.shields.io/badge/Email-huynhquocanh11112222%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8&labelColor=1e293b)](mailto:huynhquocanh11112222@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8&labelColor=1e293b)](https://www.linkedin.com/in/YOUR-LINKEDIN-ID)
+[![Location](https://img.shields.io/badge/Ho%20Chi%20Minh%20City-Vietnam-0f172a?style=for-the-badge&logo=googlemaps&logoColor=10b981&labelColor=1e293b)]()
 
 </div>
 
 ---
 
-### About Me
+### Overview
 
-- 🎓 B.Sc. Computer Science student at **IUH (K19)**, based in Ho Chi Minh City, Vietnam.
-- 🎯 Seeking an **Internship (AI / Computer Vision / Python / Backend Software Engineering)** starting around **Mid-2027**.
-- 💡 Interested in turning ML/CV models from notebooks into clean, testable, containerized services (`ONNX Runtime`, `FastAPI`, `Docker`).
+- **Education:** B.Sc. in Computer Science, **Industrial University of Ho Chi Minh City (IUH — K19)**.
+- **Focus:** Practical **Computer Vision**, **Applied AI**, and **Backend Web Engineering** — shipping models beyond notebooks with `ONNX Runtime`, `FastAPI`, `Docker`, and automated tests.
+- **Availability:** Seeking a **Software / AI / Computer Vision Internship** starting **Mid-2027**.
 
 ---
 
-### Tech Stack
+### Core Stack
 
-| Category | Tools & Technologies |
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,java,cs,pytorch,opencv,fastapi,docker,git,githubactions,sqlite,mysql,unity,linux&theme=dark&perline=13" alt="Tech Stack" />
+  </a>
+</p>
+
+| Area | Stack |
 | :--- | :--- |
-| **Languages** | Python, Java, C#, SQL, HTML/CSS/JavaScript |
-| **AI / Computer Vision** | PyTorch, Ultralytics YOLO, ONNX Runtime, OpenCV, Tesseract OCR, Scikit-learn |
-| **Backend & Web** | FastAPI, Java Web (Servlet/JSP / Spring), REST APIs, SQLite / MySQL |
-| **Engineering & DevOps** | Git, GitHub Actions, Docker, Pytest, Linux |
+| **AI & Computer Vision** | PyTorch, Ultralytics YOLO, ONNX Runtime, OpenCV, Tesseract OCR, Scikit-learn |
+| **Backend & Web** | FastAPI, Java Web (Servlet/JSP / Spring), REST APIs, SQLite, MySQL |
+| **Engineering** | Git, GitHub Actions CI, Docker, Pytest, Linux |
 
 ---
 
-### Featured Projects
+### Selected Projects
 
-| Project | Description | Stack |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="left">
+        <a href="https://github.com/QuocAnh-s/water-meter-ocr-edge">water-meter-ocr-edge</a>
+      </h4>
+      <p>
+        Standalone edge-inference pipeline for reading mechanical water meters from raw field photos.
+        Combines <b>YOLO11n-seg ONNX</b> segmentation, <b>4-point perspective rectification</b>,
+        pluggable <b>CRNN-CTC / Tesseract OCR</b>, and billing plausibility checks behind a CLI,
+        REST API &amp; interactive Web UI.
+      </p>
+      <p>
+        <code>11.1 MB ONNX</code> · <code>~64ms CPU</code> · <code>23 CI Tests</code> · <code>Docker</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="left">
+        <a href="https://github.com/QuocAnh-s/VeBinhCoThach">VeBinhCoThach</a> <sub>(Team Project)</sub>
+      </h4>
+      <p>
+        2D Tower Defense mobile game built with <b>Unity (URP 2D)</b> and <b>ARCore</b>,
+        integrating a custom <b>3-layer CNN</b> gesture recognizer deployed via <b>FastAPI</b>,
+        <b>Docker</b>, and <b>Adafruit IO</b> cloud telemetry.
+      </p>
+      <p>
+        <code>Unity C#</code> · <code>98.07% CNN Acc</code> · <code>FastAPI</code> · <code>Docker</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Engineering Approach
+
+| Vision & Edge AI | Backend & Systems | Delivery & Quality |
 | :--- | :--- | :--- |
-| **[water-meter-ocr-edge](https://github.com/QuocAnh-s/water-meter-ocr-edge)** | End-to-end water meter reading pipeline with YOLO11n-seg ONNX segmentation, 4-point perspective rectification, pluggable CRNN-CTC / Tesseract OCR, plausibility validation, REST API & interactive web UI. | `Python` `ONNX Runtime` `FastAPI` `Docker` |
-| **[VeBinhCoThach](https://github.com/QuocAnh-s/VeBinhCoThach)** *(Team Project)* | 2D Tower Defense mobile game integrating CNN gesture spell-casting, ARCore artifact viewer, FastAPI inference service, Docker & Adafruit IO telemetry. | `Unity` `C#` `FastAPI` `TensorFlow` `Docker` |
-
-> *More projects (Java Train Ticket Booking Web App, NLP Video Subtitle Summarizer, PCB Defect Detection) are currently being refactored and published here.*
-
----
-
-### Connect
-
-Feel free to reach out via email at **huynhquocanh11112222@gmail.com** for internship opportunities or collaboration.
+| Export trained PyTorch/YOLO models to lightweight **ONNX** for fast CPU inference without heavy runtime bloat. | Wrap ML pipelines behind typed **REST APIs**, input validation, and human-in-the-loop safety rules. | Ship clean project structure with **Docker**, automated **unit/integration tests**, and **GitHub Actions CI**. |
