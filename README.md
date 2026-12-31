@@ -14,6 +14,12 @@
 
 ---
 
+### Achievements & Research
+
+- **Co-author — Student Scientific Research Paper (Successfully Defended, Faculty Level — FIT, IUH):** *MeterReadAI: A Deep Learning-based Water Meter Digit Recognition System* ([original team repo](https://github.com/GiaThinh110605/MeterReadAI)). Contributed `YOLOE-v8s-seg` training, Tesseract OCR baseline evaluation, dataset labeling, and billing rules specification.
+
+---
+
 ### Core Stack
 
 <p align="left">
