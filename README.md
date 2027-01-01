@@ -110,6 +110,30 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="56%" valign="top">
+      <h4 align="left">
+        <a href="https://github.com/QuocAnh-s/vietnamese-toxic-comment-detector">vietnamese-toxic-comment-detector</a>
+      </h4>
+      <p>
+        Data-centric upgrade of our 4-class Vietnamese comment moderation project
+        (<b>42,689</b> Google Play &amp; YouTube comments). Audits &amp; fixes pre-split
+        augmentation leakage, trains a <b>144 KB</b> pure-NumPy block-normalized
+        <b>Word+Char TF-IDF + L2 LogReg</b> classifier (<b>59.18%</b> F1-macro — beating PhoBERT
+        at <code>0.27 ms</code> CPU latency), adds <b>token-level attribution</b> &amp;
+        Guideline v1.1 <code>ALLOW/REVIEW/BLOCK</code> guardrails, and runs 100% client-side.
+      </p>
+      <p>
+        <code>144 KB Pure NumPy</code> · <code>0.27ms CPU</code> · <code>18 CI Tests</code> ·
+        <a href="https://quocanh-s.github.io/vietnamese-toxic-comment-detector/"><b>Live Browser Demo ↗</b></a>
+      </p>
+    </td>
+    <td width="44%" align="center" valign="middle">
+      <a href="https://github.com/QuocAnh-s/vietnamese-toxic-comment-detector">
+        <img src="https://raw.githubusercontent.com/QuocAnh-s/vietnamese-toxic-comment-detector/main/docs/benchmark_and_cm.png" alt="Vietnamese Toxic Comment Detector Benchmark & Confusion Matrix" width="100%" />
+      </a>
+    </td>
+  </tr>
 </table>
 
 ---
