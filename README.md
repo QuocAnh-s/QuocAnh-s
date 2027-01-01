@@ -87,6 +87,28 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="56%" valign="top">
+      <h4 align="left">
+        <a href="https://github.com/QuocAnh-s/video-subtitle-summarizer">video-subtitle-summarizer</a>
+      </h4>
+      <p>
+        Hierarchical video transcript &amp; subtitle summarization system fine-tuned on
+        <b>VT-SSum</b> (<b>BART-large-cnn</b> <code>41.60%</code> ROUGE-1 / <code>0.8541</code>
+        BERTScore-F1 &amp; <b>T5-small</b>). Solves 1024-token truncation via sentence-aligned
+        <b>Map-Reduce chunking</b>, generates <b>timestamped chapters</b> from <code>.srt/.vtt</code>
+        or YouTube URLs, and ships a Gradio HF Spaces UI + ROUGE evaluator.
+      </p>
+      <p>
+        <code>BART-large &amp; T5-small</code> · <code>Map-Reduce</code> · <code>Gradio / HF Spaces</code> · <code>16 CI Tests</code>
+      </p>
+    </td>
+    <td width="44%" align="center" valign="middle">
+      <a href="https://github.com/QuocAnh-s/video-subtitle-summarizer">
+        <img src="https://raw.githubusercontent.com/QuocAnh-s/video-subtitle-summarizer/main/docs/benchmark_comparison.png" alt="VT-SSum Video Summarization Benchmark" width="100%" />
+      </a>
+    </td>
+  </tr>
 </table>
 
 ---
