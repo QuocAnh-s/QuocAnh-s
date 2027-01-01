@@ -100,7 +100,8 @@
         or YouTube URLs, and ships a Gradio HF Spaces UI + ROUGE evaluator.
       </p>
       <p>
-        <code>BART-large &amp; T5-small</code> · <code>Map-Reduce</code> · <code>Gradio / HF Spaces</code> · <code>16 CI Tests</code>
+        <code>BART-large &amp; T5-small</code> · <code>Map-Reduce</code> · <code>16 CI Tests</code> ·
+        <a href="https://quocanh-s.github.io/video-subtitle-summarizer/"><b>Live Browser Demo ↗</b></a>
       </p>
     </td>
     <td width="44%" align="center" valign="middle">
