@@ -64,18 +64,26 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="56%" valign="top">
       <h4 align="left">
-        <a href="https://github.com/QuocAnh-s/VeBinhCoThach">VeBinhCoThach</a> <sub>(Team Project)</sub>
+        <a href="https://github.com/QuocAnh-s/gesture-spell-api">gesture-spell-api</a>
       </h4>
       <p>
-        2D Tower Defense mobile game built with <b>Unity (URP 2D)</b> and <b>ARCore</b>,
-        integrating a custom <b>3-layer CNN</b> gesture recognizer (<code>98.07%</code> test accuracy)
-        deployed via <b>FastAPI</b>, <b>Docker</b>, and <b>Adafruit IO</b> telemetry.
+        Zero-TensorFlow gesture recognition microservice extracted &amp; upgraded from our
+        2D Tower Defense game <a href="https://github.com/QuocAnh-s/VeBinhCoThach"><b>Vệ Binh Cổ Thạch</b></a>.
+        Runs the trained 3-layer Quick, Draw! CNN (<b>98.07%</b> accuracy, 220k params) in
+        <b>pure vectorized NumPy</b> (<code>2.71 ms</code> CPU latency), adds multi-signal
+        <b>OOD stroke rejection</b> (confidence + entropy + margin), and ships an
+        <b>interactive HTML5 Drawing Canvas UI</b>, Unity-compatible REST API &amp; Docker.
       </p>
       <p>
-        <code>Unity C#</code> · <code>TensorFlow / Keras</code> · <code>FastAPI</code> · <code>Docker</code>
+        <code>803 KB Pure NumPy</code> · <code>2.71ms CPU</code> · <code>13 CI Tests</code> · <code>Docker</code>
       </p>
+    </td>
+    <td width="44%" align="center" valign="middle">
+      <a href="https://github.com/QuocAnh-s/gesture-spell-api">
+        <img src="https://raw.githubusercontent.com/QuocAnh-s/gesture-spell-api/main/docs/confusion-matrix.png" alt="Gesture CNN Confusion Matrix (98.07% Accuracy)" width="100%" />
+      </a>
     </td>
   </tr>
 </table>
