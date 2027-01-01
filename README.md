@@ -7,7 +7,7 @@
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-huynhquocanh11112222%40gmail.com-0f172a?style=for-the-badge&logo=gmail&logoColor=38bdf8&labelColor=1e293b)](mailto:huynhquocanh11112222@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8&labelColor=1e293b)](https://www.linkedin.com/in/qu%E1%BB%91c-anh-undefined-2611113a8/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-quocanh--s-0f172a?style=for-the-badge&logo=linkedin&logoColor=38bdf8&labelColor=1e293b)](https://www.linkedin.com/in/quocanh-s)
 [![Paper](https://img.shields.io/badge/SSRC%202026-Published%20Paper-0f172a?style=for-the-badge&logo=googlescholar&logoColor=10b981&labelColor=1e293b)](https://ssrc.fit.iuh.edu.vn/conf/article/view/500)
 [![CI](https://img.shields.io/github/actions/workflow/status/QuocAnh-s/water-meter-ocr-edge/ci.yml?style=for-the-badge&label=Flagship%20CI&labelColor=1e293b)](https://github.com/QuocAnh-s/water-meter-ocr-edge/actions)
 
