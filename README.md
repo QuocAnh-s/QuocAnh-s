@@ -77,7 +77,8 @@
         <b>interactive HTML5 Drawing Canvas UI</b>, Unity-compatible REST API &amp; Docker.
       </p>
       <p>
-        <code>803 KB Pure NumPy</code> · <code>2.71ms CPU</code> · <code>13 CI Tests</code> · <code>Docker</code>
+        <code>803 KB Pure NumPy</code> · <code>2.71ms CPU</code> · <code>13 CI Tests</code> ·
+        <a href="https://quocanh-s.github.io/gesture-spell-api/"><b>Live Browser Demo ↗</b></a>
       </p>
     </td>
     <td width="44%" align="center" valign="middle">
